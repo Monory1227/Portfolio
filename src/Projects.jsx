@@ -21,7 +21,7 @@ const projects = [
             'Takes a short description of your mood and returns a matching ' +
             'dish using the Gemini API, wrapped in a simple Tkinter interface.',
         tech: ['Python', 'Tkinter', 'Gemini API'],
-        link: null,
+        link: 'https://github.com/Monory1227/Food-Mood-Generator/tree/main',
     },
     {
         title: 'Data Dashboard',
