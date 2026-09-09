@@ -69,7 +69,7 @@ function Experience() {
                             key={job.company}
                             style={{
                                 flex: '1 1 230px',
-                                border: '1px solid #e5e7eb',
+                                border: '1px solid #000000',
                                 borderRadius: '4px',
                                 padding: '1.75rem',
                                 display: 'flex',

@@ -38,9 +38,9 @@ const projects = [
         title: 'Chess Engine',
         accent: '#000000',
         status: 'In progress',
-        description: 'A chess engine written from scratch in modern C++ using bitboards and alpha-beta search',
-        tech: ['C++'],
-        link: null,
+        description: 'A chess engine written from scratch in modern C++. Given any chess position, it searches ahead through possible move sequences and returns the move it judges best. It uses bitboards for efficient board representation and implements the alpha-beta pruning algorithm for move evaluation.',
+        tech: ['C++', 'CMake', 'Bitboards', 'Alpha-Beta Search'],
+        link: 'https://github.com/Monory1227/ChessBot',
     },
 ]
 
