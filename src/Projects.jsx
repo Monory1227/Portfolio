@@ -34,6 +34,14 @@ const projects = [
         tech: ['Flask', 'Python', 'OpenWeatherMap API'],
         link: null,
     },
+        {
+        title: 'Chess Engine',
+        accent: '#000000',
+        status: 'In progress',
+        description: 'A chess engine written from scratch in modern C++ using bitboards and alpha-beta search',
+        tech: ['C++'],
+        link: null,
+    },
 ]
 
 function Projects() {
