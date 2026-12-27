@@ -42,6 +42,17 @@ const projects = [
         tech: ['C++', 'CMake', 'Bitboards', 'Alpha-Beta Search'],
         link: 'https://github.com/Monory1227/ChessBot',
     },
+    {
+        title: 'Manual Q&A',
+        accent: '#7c3aed',
+        status: 'Personal project',
+        description:
+            'A command-line tool that answers questions about a car owner\'s manual. ' +
+            'It searches the PDF for the most relevant pages, then has Claude ' +
+            'answer from only those pages and cite the page number.',
+        tech: ['Python', 'Claude API', 'BM25', 'RAG'],
+        link: 'https://github.com/Monory1227/manual-qa',
+    },
 ]
 
 function Projects() {
