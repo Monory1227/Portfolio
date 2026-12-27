@@ -43,7 +43,7 @@ const projects = [
         link: 'https://github.com/Monory1227/ChessBot',
     },
     {
-        title: 'Manual Q&A',
+        title: "Owner's Manual Q&A",
         accent: '#7c3aed',
         status: 'Personal project',
         description:
