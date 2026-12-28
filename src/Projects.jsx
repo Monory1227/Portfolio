@@ -26,12 +26,12 @@ const projects = [
     {
         title: 'Data Dashboard',
         accent: '#059669',
-        status: 'In progress',
+        status: 'Personal project',
         description:
-            'A web dashboard pulling live weather and market data into one ' +
-            'view. Built with Flask on the backend, consuming several public ' +
-            'APIs and rendering the results as charts.',
-        tech: ['Flask', 'Python', 'OpenWeatherMap API'],
+            'A Flask dashboard showing Lewisville weather history and SPY daily ' +
+            'closing prices. Python scripts collect data from two public APIs into ' +
+            'SQLite, and Chart.js draws the charts.',
+        tech: ['Flask', 'Python', 'SQLite', 'Chart.js'],
         link: null,
     },
         {
@@ -53,6 +53,7 @@ const projects = [
         tech: ['Python', 'Claude API', 'BM25', 'RAG'],
         link: 'https://github.com/Monory1227/manual-qa',
     },
+
 ]
 
 function Projects() {
