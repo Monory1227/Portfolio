@@ -32,7 +32,7 @@ const projects = [
             'closing prices. Python scripts collect data from two public APIs into ' +
             'SQLite, and Chart.js draws the charts.',
         tech: ['Flask', 'Python', 'SQLite', 'Chart.js'],
-        link: null,
+        link: 'https://github.com/Monory1227/data-dashboard'
     },
         {
         title: 'Chess Engine',
