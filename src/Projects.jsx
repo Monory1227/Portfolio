@@ -32,7 +32,8 @@ const projects = [
             'closing prices. Python scripts collect data from two public APIs into ' +
             'SQLite, and Chart.js draws the charts.',
         tech: ['Flask', 'Python', 'SQLite', 'Chart.js'],
-        link: 'https://github.com/Monory1227/data-dashboard'
+        link: 'https://github.com/Monory1227/data-dashboard',
+        demo: 'https://fruitnoobs.pythonanywhere.com',
     },
         {
         title: 'Chess Engine',
@@ -147,9 +148,12 @@ function Projects() {
                                     </span>
                                 ))}
                             </div>
-
+                            
                             {project.link && (
                                 <a href={project.link} target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.85rem', color: project.accent, textDecoration: 'none' }}>View on GitHub →</a>
+                            )}
+                            {project.demo && (
+                                <a href={project.demo} target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.85rem', color: project.accent, textDecoration: 'none' }}>View Demo →</a>
                             )}
                         </div>
                     ))}
